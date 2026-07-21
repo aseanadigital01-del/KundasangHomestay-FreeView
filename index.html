@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kinabalu Highland Haven | Homestay Kundasang</title>
+  <meta name="description" content="Homestay premium di Kundasang dengan pemandangan Gunung Kinabalu, ruang keluarga, BBQ, dapur dan tempahan terus melalui WhatsApp.">
+  <meta name="theme-color" content="#132c27">
+
+  <meta property="og:title" content="Kinabalu Highland Haven | Homestay Kundasang">
+  <meta property="og:description" content="Percutian sejuk di Kundasang dengan pemandangan Gunung Kinabalu dan tempahan WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ms_MY">
+
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://upload.wikimedia.org" crossorigin>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":["VacationRental","LodgingBusiness"],
+    "name":"Kinabalu Highland Haven",
+    "description":"Homestay demo di Kundasang, Sabah.",
+    "telephone":"+601170271359",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Kundasang",
+      "addressRegion":"Sabah",
+      "addressCountry":"MY"
+    }
+  }
+  </script>
+
+  <style>
+    :root{
+      --forest:#132c27;
+      --forest-2:#1f4b40;
+      --sage:#dce8df;
+      --cream:#f7f3ea;
+      --gold:#d7a650;
+      --white:#ffffff;
+      --ink:#16211e;
+      --muted:#6c7874;
+      --line:rgba(19,44,39,.13);
+      --shadow:0 25px 70px rgba(13,41,34,.18);
+      --container:1180px;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{min-width:320px;color:var(--ink);background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.65;overflow-x:hidden}
+    body.menu-open,body.modal-open{overflow:hidden}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    button{cursor:pointer}
+    img{display:block;width:100%;height:100%;object-fit:cover}
+    .container{width:min(calc(100% - 30px),var(--container));margin:auto}
+    .section{padding:92px 0}
+    .section-soft{background:var(--cream)}
+    h1,h2,h3{letter-spacing:-.045em}
+    h2{font-size:clamp(2.1rem,4vw,3.7rem);line-height:1.06}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;color:var(--forest-2);font-size:.75rem;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow::before{content:"";width:32px;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}
+    .eyebrow.light{color:#efdcae}
+    .section-heading{max-width:820px;margin-bottom:40px}
+    .section-heading.center{text-align:center;margin-inline:auto}
+    .section-heading.center .eyebrow{justify-content:center}
+    .section-heading.center .eyebrow::before{display:none}
+    .section-heading p{margin-top:13px;color:var(--muted);font-size:1.02rem}
+
+    .btn{display:inline-flex;min-height:52px;align-items:center;justify-content:center;gap:9px;padding:0 22px;border:1px solid transparent;border-radius:999px;font-weight:900;transition:.25s ease}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{color:#fff;background:linear-gradient(135deg,var(--gold),#bc8230);box-shadow:0 14px 34px rgba(188,130,48,.26)}
+    .btn-dark{color:#fff;background:var(--forest)}
+    .btn-glass{color:#fff;border-color:rgba(255,255,255,.34);background:rgba(255,255,255,.12);backdrop-filter:blur(12px)}
+    .btn-whatsapp{color:#fff;background:#25d366}
+    .btn-full{width:100%}
+}
+
+    header{position:fixed;z-index:1000;top:0;left:0;width:100%;border-bottom:1px solid rgba(255,255,255,.11);background:rgba(12,34,29,.58);backdrop-filter:blur(15px);transition:.25s ease}
+    header.scrolled{background:rgba(12,34,29,.96);box-shadow:0 12px 34px rgba(0,0,0,.2)}
+    .nav{display:flex;min-height:78px;align-items:center;justify-content:space-between;gap:22px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff}
+    .brand-mark{display:grid;width:46px;height:46px;place-items:center;border:1px solid rgba(255,255,255,.25);border-radius:50%;font-weight:1000}
+    .brand-copy{display:flex;flex-direction:column;line-height:1}
+    .brand-copy strong{font-size:.94rem}
+    .brand-copy small{margin-top:7px;color:rgba(255,255,255,.63);font-size:.55rem;letter-spacing:.16em;text-transform:uppercase}
+    .navlinks{display:flex;align-items:center;gap:24px}
+    .navlinks a{color:rgba(255,255,255,.84);font-size:.8rem;font-weight:800}
+    .navlinks a:hover{color:#fff}
+    .nav-cta{padding:11px 16px;border-radius:999px;background:var(--gold);color:#fff!important}
+    .menu{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.22);border-radius:50%;color:#fff;background:rgba(255,255,255,.08)}
+
+    .hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:126px 0 58px;color:#fff;overflow:hidden;background:
+      linear-gradient(90deg,rgba(11,35,29,.94) 0%,rgba(11,35,29,.70) 48%,rgba(11,35,29,.18) 100%),
+      url("https://images.unsplash.com/photo-1571639093852-a67fa7bd5e08?auto=format&fit=crop&w=1800&q=72") center/cover no-repeat}
+    .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 64%,rgba(11,35,29,.88)),radial-gradient(circle at 80% 20%,rgba(215,166,80,.15),transparent 26%)}
+    .hero::after{content:"";position:absolute;inset:-15%;background:radial-gradient(circle,rgba(255,255,255,.09) 0 1px,transparent 2px);background-size:100px 100px;animation:drift 18s linear infinite;opacity:.24}
+    @keyframes drift{to{transform:translate3d(100px,30px,0)}}
+    .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .72fr;gap:60px;align-items:center}
+    .hero-copy h1{font-size:clamp(3.2rem,7vw,6.4rem);line-height:.92}
+    .hero-copy h1 span{display:block;color:#f0d496}
+    .hero-copy>p{max-width:700px;margin-top:22px;color:rgba(255,255,255,.78);font-size:1.08rem}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .hero-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;margin-top:26px;color:rgba(255,255,255,.82);font-size:.85rem}
+    .booking-card{padding:28px;border:1px solid rgba(255,255,255,.22);border-radius:24px;background:rgba(255,255,255,.12);backdrop-filter:blur(16px);box-shadow:var(--shadow)}
+    .booking-card h2{margin-top:6px;font-size:2rem}
+    .quick-form{display:grid;gap:12px;margin:22px 0}
+    .quick-form label{display:grid;gap:6px;color:rgba(255,255,255,.7);font-size:.78rem;font-weight:800}
+    .quick-form input,.quick-form select{width:100%;padding:12px;border:1px solid rgba(255,255,255,.22);border-radius:12px;color:#fff;background:rgba(8,29,24,.54);outline:none}
+    .booking-card small{display:block;margin-top:10px;color:rgba(255,255,255,.58);font-size:.7rem;text-align:center}
+
+    .trust{background:var(--forest);color:#fff}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+    .trust-grid div{padding:23px;text-align:center;border-right:1px solid rgba(255,255,255,.10)}
+    .trust-grid div:last-child{border-right:0}
+    .trust-grid strong{display:block;color:#efd79c;font-size:2rem}
+    .trust-grid span{color:rgba(255,255,255,.6);font-size:.72rem;text-transform:uppercase}
+
+    .story-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:60px;align-items:center}
+    .story-image{position:relative;min-height:570px;overflow:hidden;border-radius:26px;box-shadow:var(--shadow)}
+    .story-image img{object-position:center}
+    .story-note{position:absolute;left:22px;right:22px;bottom:22px;padding:18px;border:1px solid rgba(255,255,255,.22);border-radius:18px;color:#fff;background:rgba(19,44,39,.72);backdrop-filter:blur(14px)}
+    .story-note span{display:block;color:rgba(255,255,255,.62);font-size:.82rem}
+    .story-copy p{margin-top:15px;color:var(--muted)}
+    .benefit-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+    .benefit-list div{padding:16px;border:1px solid var(--line);border-radius:14px;background:#fff}
+    .benefit-list strong{display:block;color:var(--forest)}
+    .benefit-list span{color:var(--muted);font-size:.82rem}
+
+    .units{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .unit-card{overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:0 18px 44px rgba(19,44,39,.08);transition:.28s ease}
+    .unit-card:hover{transform:translateY(-7px);box-shadow:var(--shadow)}
+    .unit-image{position:relative;height:245px;overflow:hidden}
+    .unit-image img{transition:.5s ease}
+    .unit-card:hover .unit-image img{transform:scale(1.05)}
+    .unit-badge{position:absolute;top:14px;left:14px;padding:7px 11px;border-radius:999px;color:#fff;background:var(--forest);font-size:.68rem;font-weight:900}
+    .unit-body{padding:22px}
+    .unit-top{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+    .unit-top h3{font-size:1.25rem}
+    .unit-price{color:var(--forest);font-size:1.35rem;font-weight:1000}
+    .unit-price small{color:var(--muted);font-size:.68rem}
+    .unit-body>p{margin-top:8px;color:var(--muted);font-size:.88rem}
+    .unit-features{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:16px}
+    .unit-features span{padding:9px;border-radius:10px;background:var(--cream);font-size:.74rem;text-align:center}
+    .unit-actions{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:18px}
+    .unit-actions button{min-height:46px;border-radius:999px;font-weight:900}
+    .select-unit{border:0;color:#fff;background:var(--forest)}
+    .unit-view{width:46px;border:1px solid var(--line);color:var(--forest);background:#fff}
+
+    .mountain-section{color:#fff;background:
+      linear-gradient(rgba(12,35,29,.88),rgba(12,35,29,.88)),
+      url("https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Kinabalu_from_Kundasang_Town.jpg/1280px-Mount_Kinabalu_from_Kundasang_Town.jpg") center/cover fixed}
+    .amenities{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .amenity{padding:24px;border:1px solid rgba(255,255,255,.2);border-radius:20px;background:rgba(255,255,255,.1);backdrop-filter:blur(14px)}
+    .amenity span{font-size:2rem}
+    .amenity h3{margin-top:12px}
+    .amenity p{margin-top:7px;color:rgba(255,255,255,.66);font-size:.86rem}
+
+    .gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:260px 260px;gap:14px}
+    .gallery button{position:relative;overflow:hidden;border:0;border-radius:18px;background:#ddd}
+    .gallery button:first-child{grid-row:1/3}
+    .gallery button::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 48%,rgba(11,35,29,.74))}
+    .gallery img{transition:.5s ease}
+    .gallery button:hover img{transform:scale(1.06)}
+    .gallery span{position:absolute;z-index:2;left:17px;bottom:14px;color:#fff;font-weight:900}
+
+    .places{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .place{padding:23px;border:1px solid var(--line);border-radius:18px;background:#fff;transition:.25s ease}
+    .place:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+    .place img{height:150px;border-radius:12px;margin-bottom:16px}
+    .place p{margin-top:7px;color:var(--muted);font-size:.85rem}
+
+    .booking-section{color:#fff;background:
+      linear-gradient(90deg,rgba(10,31,26,.97),rgba(10,31,26,.79)),
+      url("https://images.unsplash.com/photo-1767439737266-8dbd3041bf2a?auto=format&fit=crop&w=1600&q=70") center/cover}
+    .booking-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+    .booking-copy p{margin-top:15px;color:rgba(255,255,255,.68)}
+    .booking-copy ul{display:grid;gap:10px;margin-top:22px;color:rgba(255,255,255,.78)}
+    .booking-form{padding:30px;border-radius:24px;color:var(--ink);background:#fff;box-shadow:var(--shadow)}
+    .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .form-grid label{display:grid;gap:7px;font-size:.76rem;font-weight:900;text-transform:uppercase}
+    .form-grid label.full{grid-column:1/-1}
+    .form-grid input,.form-grid select,.form-grid textarea{width:100%;padding:13px;border:1px solid var(--line);border-radius:12px;color:var(--ink);background:#fafafa;outline:none;text-transform:none}
+    .form-grid textarea{min-height:100px;resize:vertical}
+    .summary{margin:20px 0;padding:18px;border-radius:16px;background:var(--cream)}
+    .summary div{display:flex;justify-content:space-between;gap:18px;padding:7px 0}
+    .summary .total{margin-top:8px;padding-top:14px;border-top:1px solid var(--line)}
+    .summary .total strong{color:var(--forest);font-size:1.6rem}
+    .booking-form small{display:block;margin-top:10px;color:var(--muted);font-size:.7rem;text-align:center}
+
+    .final-cta{padding:78px 0;color:#fff;background:linear-gradient(135deg,var(--forest),var(--forest-2))}
+    .final-grid{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+    .final-grid p{margin-top:10px;color:rgba(255,255,255,.68)}
+
+    footer{color:#fff;background:#081914}
+    .footer-grid{display:grid;grid-template-columns:1.4fr .7fr 1fr;gap:42px;padding:56px 0}
+    .footer-grid h3{margin-bottom:12px;font-size:.82rem;text-transform:uppercase}
+    .footer-grid p,.footer-grid a,.footer-grid span{display:block;color:rgba(255,255,255,.58);font-size:.82rem}
+    .footer-grid a{margin-bottom:8px}
+    .footer-bottom{display:flex;justify-content:space-between;gap:18px;padding:18px 0;border-top:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.44);font-size:.74rem}
+
+    .float-wa,.float-call{position:fixed;right:18px;z-index:900;display:grid;width:56px;height:56px;place-items:center;border-radius:50%;color:#fff;box-shadow:0 14px 30px rgba(0,0,0,.23)}
+    .float-wa{bottom:18px;background:#25d366;animation:pulse 2.2s infinite}
+    .float-call{bottom:84px;background:var(--gold)}
+    @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 14px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+    .lightbox{position:fixed;z-index:2200;inset:0;display:none;place-items:center;padding:18px;background:rgba(4,14,12,.92)}
+    .lightbox.open{display:grid}
+    .lightbox img{max-width:min(1150px,94vw);max-height:88vh;object-fit:contain}
+    .lightbox button{position:absolute;top:18px;right:18px;width:44px;height:44px;border:1px solid rgba(255,255,255,.24);border-radius:50%;color:#fff;background:rgba(255,255,255,.08)}
+    .reveal{opacity:0;transform:translateY(24px);transition:.7s ease}
+    .reveal.show{opacity:1;transform:none}
+
+    @media(max-width:1020px){
+      .hero-grid,.story-grid,.booking-layout{grid-template-columns:1fr}
+      .booking-card{max-width:620px}
+      .units{grid-template-columns:repeat(2,1fr)}
+      .amenities,.places{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:1fr 1fr;grid-template-rows:300px 220px 220px}
+      .gallery button:first-child{grid-column:1/3;grid-row:auto}
+      .footer-grid{grid-template-columns:1fr 1fr}
+    }
+
+    @media(max-width:780px){
+      .menu{display:block}
+      .navlinks{position:fixed;top:78px;left:0;right:0;display:flex;max-height:0;overflow:hidden;flex-direction:column;align-items:stretch;gap:0;background:rgba(10,31,26,.98);transition:.3s ease}
+      .navlinks.open{max-height:440px}
+      .navlinks a{padding:15px 18px;border-bottom:1px solid rgba(255,255,255,.09)}
+      .nav-cta{margin:12px 18px;text-align:center}
+      .trust-grid{grid-template-columns:repeat(2,1fr)}
+      .trust-grid div:nth-child(2){border-right:0}
+      .amenities,.places{grid-template-columns:1fr}
+      .final-grid{grid-template-columns:1fr}
+      .footer-grid{grid-template-columns:1fr}
+    }
+
+    @media(max-width:580px){
+      .container{width:min(calc(100% - 24px),var(--container))}
+      .section{padding:72px 0}
+      .hero{padding-top:108px;background-position:55% center}
+      .hero-copy h1{font-size:clamp(3rem,15vw,4.5rem)}
+      .hero-actions{display:grid;grid-template-columns:1fr}
+      .hero-actions .btn{width:100%}
+      .hero-points,.benefit-list,.units,.amenities,.gallery,.places,.form-grid{grid-template-columns:1fr}
+      .gallery{grid-template-rows:repeat(5,250px)}
+      .gallery button:first-child{grid-column:auto}
+      .trust-grid{grid-template-columns:1fr 1fr}
+      .unit-actions{grid-template-columns:1fr}
+      .unit-view{width:100%}
+      .form-grid label.full{grid-column:auto}
+      .footer-bottom{align-items:flex-start;flex-direction:column}
+    }
+
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{animation:none!important;transition:none!important}
+      .reveal{opacity:1;transform:none}
+    }
+  </style>
+</head>
+
+<body>
+<aside class="booking-card reveal">
+          <span class="eyebrow light">Semakan Pantas</span>
+          <h2>Rancang Percutian Anda</h2>
+
+          <div class="quick-form">
+            <label>
+              Check-in
+              <input id="quickCheckIn" type="date">
+            </label>
+
+            <label>
+              Check-out
+              <input id="quickCheckOut" type="date">
+            </label>
+
+            <label>
+              Tetamu
+              <select id="quickGuests">
+                <option value="2">2 tetamu</option>
+                <option value="4">4 tetamu</option>
+                <option value="6">6 tetamu</option>
+                <option value="8">8 tetamu</option>
+                <option value="10">10 tetamu</option>
+              </select>
+            </label>
+          </div>
+
+          <button class="btn btn-primary btn-full" id="quickButton" type="button">
+            Lihat Pilihan
+          </button>
+
+          <small>Harga akhir tertakluk pada tarikh dan jenis penginapan.</small>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-grid">
+        <div><strong class="counter" data-target="3">0</strong><span>Jenis Unit</span></div>
+        <div><strong class="counter" data-target="10">0</strong><span>Maksimum Tetamu</span></div>
+        <div><strong class="counter" data-target="6">0</strong><span>Tarikan Berdekatan</span></div>
+        <div><strong>24/7</strong><span>Permintaan Booking</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-grid">
+        <div class="story-image reveal">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Kinabalu_from_Kundasang_Town.jpg/1280px-Mount_Kinabalu_from_Kundasang_Town.jpg"
+            alt="Gunung Kinabalu dilihat dari Pekan Kundasang"
+            loading="lazy"
+            decoding="async"
+          >
+
+          <div class="story-note">
+            <strong>Kundasang sebenar. Gunung Kinabalu sebenar.</strong>
+            <span>Visual lokasi digunakan untuk memberi gambaran suasana percutian.</span>
+          </div>
+        </div>
+
+        <div class="story-copy reveal">
+          <span class="eyebrow">Apa Yang Tetamu Mahukan?</span>
+          <h2>Tempat Yang Cantik, Selesa Dan Mudah Ditempah</h2>
+
+          <p>
+            Tetamu tidak mahu mencari maklumat di banyak tempat. Mereka mahu terus
+            tahu berapa harga, berapa orang boleh menginap, apa kemudahan dan
+            bagaimana mahu booking.
+          </p>
+
+          <p>
+            Landing page ini disusun supaya tetamu boleh melihat pengalaman,
+            memilih unit dan menghantar booking dalam beberapa langkah sahaja.
+          </p>
+
+          <div class="benefit-list">
+            <div><strong>Privasi</strong><span>Ruang khas untuk keluarga dan kumpulan.</span></div>
+            <div><strong>Kemudahan jelas</strong><span>Dapur, BBQ, WiFi dan parking.</span></div>
+            <div><strong>Harga mudah faham</strong><span>Kiraan malam automatik.</span></div>
+            <div><strong>Booking cepat</strong><span>Semua maklumat terus ke WhatsApp.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="unit">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Pilihan Penginapan</span>
+          <h2>Pilih Unit Mengikut Jumlah Tetamu</h2>
+          <p>Setiap pilihan mempunyai kapasiti, kemudahan dan harga yang berbeza.</p>
+        </div>
+
+        <div class="units" id="unitGrid"></div>
+      </div>
+    </section>
+
+    <section class="section mountain-section" id="kemudahan">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow light">Kemudahan Utama</span>
+          <h2>Lebih Selesa Untuk Tinggal, Masak Dan Bersantai</h2>
+        </div>
+
+        <div class="amenities">
+          <article class="amenity reveal"><span>🍳</span><h3>Dapur Lengkap</h3><p>Sediakan makanan dan sarapan bersama keluarga.</p></article>
+          <article class="amenity reveal"><span>🔥</span><h3>Ruang BBQ</h3><p>Nikmati malam sejuk Kundasang dengan BBQ santai.</p></article>
+          <article class="amenity reveal"><span>🚗</span><h3>Parking Mudah</h3><p>Ruang parking berhampiran penginapan.</p></article>
+          <article class="amenity reveal"><span>📶</span><h3>WiFi & Hiburan</h3><p>Kekal berhubung sepanjang percutian.</p></article>
+          <article class="amenity reveal"><span>👨‍👩‍👧‍👦</span><h3>Mesra Keluarga</h3><p>Susun atur sesuai untuk anak-anak dan keluarga.</p></article>
+          <article class="amenity reveal"><span>🌄</span><h3>Suasana Tanah Tinggi</h3><p>Udara sejuk dan pemandangan yang menenangkan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeri">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Galeri Kundasang</span>
+          <h2>Lihat Suasana Sebenar Sekitar Kundasang</h2>
+          <p>Gunung Kinabalu, kampung tanah tinggi dan tarikan keluarga ditampilkan dalam satu galeri.</p>
+        </div>
+
+        <div class="gallery">
+          <button type="button" data-image="https://images.unsplash.com/photo-1571639093852-a67fa7bd5e08?auto=format&fit=crop&w=1800&q=78" class="reveal">
+            <img src="https://images.unsplash.com/photo-1571639093852-a67fa7bd5e08?auto=format&fit=crop&w=1000&q=65" alt="Gunung Kinabalu diselubungi awan" loading="lazy">
+            <span>Gunung Kinabalu</span>
+          </button>
+
+          <button type="button" data-image="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Kinabalu_from_Kundasang_Town.jpg/1280px-Mount_Kinabalu_from_Kundasang_Town.jpg" class="reveal">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Mount_Kinabalu_from_Kundasang_Town.jpg/960px-Mount_Kinabalu_from_Kundasang_Town.jpg" alt="Pekan Kundasang dan Gunung Kinabalu" loading="lazy">
+            <span>Pekan Kundasang</span>
+          </button>
+
+          <button type="button" data-image="https://images.unsplash.com/photo-1767439737266-8dbd3041bf2a?auto=format&fit=crop&w=1800&q=78" class="reveal">
+            <img src="https://images.unsplash.com/photo-1767439737266-8dbd3041bf2a?auto=format&fit=crop&w=900&q=65" alt="Kampung di kawasan bukit Kundasang" loading="lazy">
+            <span>Kampung Tanah Tinggi</span>
+          </button>
+
+          <button type="button" data-image="https://images.unsplash.com/photo-1767535873163-92659640d2e4?auto=format&fit=crop&w=1800&q=78" class="reveal">
+            <img src="https://images.unsplash.com/photo-1767535873163-92659640d2e4?auto=format&fit=crop&w=900&q=65" alt="Sosodikon Hill Kundasang" loading="lazy">
+            <span>Sosodikon Hill</span>
+          </button>
+
+          <button type="button" data-image="https://images.unsplash.com/photo-1768391547939-7da68d59e545?auto=format&fit=crop&w=1800&q=78" class="reveal">
+            <img src="https://images.unsplash.com/photo-1768391547939-7da68d59e545?auto=format&fit=crop&w=900&q=65" alt="Desa Dairy Farm Kundasang" loading="lazy">
+            <span>Desa Dairy Farm</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="tarikan">
+      <div class="container">
+        <div class="section-heading center reveal">
+          <span class="eyebrow">Tempat Menarik</span>
+          <h2>Percutian Bukan Sekadar Menginap</h2>
+          <p>Tarikan utama di Kundasang membantu menaikkan nilai pengalaman dan mendorong tetamu untuk booking lebih awal.</p>
+        </div>
+
+        <div class="places">
+          <article class="place reveal">
+            <img src="https://images.unsplash.com/photo-1768391547939-7da68d59e545?auto=format&fit=crop&w=700&q=62" alt="Desa Dairy Farm Kundasang" loading="lazy">
+            <h3>Desa Dairy Farm</h3>
+            <p>Aktiviti keluarga dan suasana ladang di tanah tinggi.</p>
+          </article>
+
+          <article class="place reveal">
+            <img src="https://images.unsplash.com/photo-1767535873163-92659640d2e4?auto=format&fit=crop&w=700&q=62" alt="Sosodikon Hill Kundasang" loading="lazy">
+            <h3>Sosodikon Hill</h3>
+            <p>Pemandangan bukit, kebun dan landskap Kundasang.</p>
+          </article>
+
+          <article class="place reveal">
+            <img src="https://images.unsplash.com/photo-1571639093852-a67fa7bd5e08?auto=format&fit=crop&w=700&q=62" alt="Gunung Kinabalu" loading="lazy">
+            <h3>Kinabalu Park</h3>
+            <p>Alam semula jadi, udara sejuk dan suasana kaki gunung.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="tempahan">
+      <div class="container booking-layout">
+        <div class="booking-copy reveal">
+          <span class="eyebrow light">Tempahan Mudah</span>
+          <h2>Semak Harga & Hantar Permintaan Booking</h2>
+
+          <p>
+            Isi tarikh, pilih unit dan jumlah tetamu. Sistem akan mengira jumlah
+            malam serta deposit secara automatik.
+          </p>
+
+          <ul>
+            <li>✓ Kiraan jumlah malam</li>
+            <li>✓ Harga mengikut unit</li>
+            <li>✓ Deposit 50% sebagai demo</li>
+            <li>✓ Tempahan terus ke WhatsApp</li>
+          </ul>
+        </div>
+
+        <form class="booking-form reveal" id="bookingForm">
+          <div class="form-grid">
+            <label>
+              Nama penuh
+              <input id="name" type="text" required placeholder="Nama penuh">
+            </label>
+
+            <label>
+              Nombor WhatsApp
+              <input id="phone" type="tel" required placeholder="01X-XXXX XXXX">
+            </label>
+
+            <label>
+              Check-in
+              <input id="checkIn" type="date" required>
+            </label>
+
+            <label>
+              Check-out
+              <input id="checkOut" type="date" required>
+            </label>
+
+            <label>
+              Jenis penginapan
+              <select id="unitSelect" required></select>
+            </label>
+
+            <label>
+              Jumlah tetamu
+              <select id="guestSelect">
+                <option value="2">2 tetamu</option>
+                <option value="4">4 tetamu</option>
+                <option value="6">6 tetamu</option>
+                <option value="8">8 tetamu</option>
+                <option value="10">10 tetamu</option>
+              </select>
+            </label>
+
+            <label class="full">
+              Catatan
+              <textarea id="notes" placeholder="Contoh: perlukan BBQ atau check-in lewat."></textarea>
+            </label>
+          </div>
+
+          <div class="summary" aria-live="polite">
+            <div><span>Jumlah malam</span><strong id="nights">0 malam</strong></div>
+            <div><span>Harga penginapan</span><strong id="price">RM0</strong></div>
+            <div><span>Deposit 50%</span><strong id="deposit">RM0</strong></div>
+            <div class="total"><span>Jumlah keseluruhan</span><strong id="total">RM0</strong></div>
+          </div>
+
+          <button class="btn btn-whatsapp btn-full" type="submit">
+            Hantar Booking Ke WhatsApp
+          </button>
+
+          <small>Permintaan booking tertakluk pada semakan kekosongan.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container final-grid">
+        <div>
+          <span class="eyebrow light">Weekend Cepat Penuh</span>
+          <h2>Rancang Percutian Kundasang Anda Lebih Awal</h2>
+          <p>Semak tarikh dan pilih unit yang sesuai untuk keluarga anda.</p>
+        </div>
+
+        <a href="#tempahan" class="btn btn-primary">Semak Tarikh Sekarang</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#utama">
+          <span class="brand-mark">KHH</span>
+          <span class="brand-copy">
+            <strong>KINABALU HIGHLAND HAVEN</strong>
+            <small>Kundasang • Sabah</small>
+          </span>
+        </a>
+
+        <p style="margin-top:16px">
+          Demo landing page homestay Kundasang untuk portfolio dan pemasaran.
+        </p>
+      </div>
+
+      <div>
+        <h3>Pautan</h3>
+        <a href="#unit">Penginapan</a>
+        <a href="#kemudahan">Kemudahan</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#tempahan">Tempahan</a>
+      </div>
+
+      <div>
+        <h3>Hubungi</h3>
+        <a href="https://wa.me/601170271359" target="_blank" rel="noopener">WhatsApp: 011-7027 1359</a>
+        <a href="tel:+601170271359">Telefon: 011-7027 1359</a>
+        <span>Kundasang, Sabah</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2026 Kinabalu Highland Haven. Demo Portfolio.</span>
+      <span>Landing Page by Aseana Digital</span>
+    </div>
+  </footer>
+
+  <a class="float-call" href="tel:+601170271359" aria-label="Call">☎</a>
+  <a class="float-wa" href="https://wa.me/601170271359" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button id="lightboxClose" type="button">×</button>
+    <img id="lightboxImage" src="" alt="Paparan galeri Kundasang">
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const whatsappNumber = "601170271359";
+
+      const units = [
+        {
+          name:"Couple Studio",
+          badge:"2–3 Tetamu",
+          price:260,
+          guests:3,
+          beds:"1 katil queen",
+          rooms:"Studio",
+          image:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=65",
+          description:"Ruang privasi untuk pasangan atau keluarga kecil."
+        },
+        {
+          name:"Family Cabin",
+          badge:"Pilihan Popular",
+          price:420,
+          guests:6,
+          beds:"2 bilik tidur",
+          rooms:"Ruang keluarga",
+          image:"https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=900&q=65",
+          description:"Kabin keluarga dengan dapur, BBQ dan ruang santai."
+        },
+        {
+          name:"Highland Villa",
+          badge:"Keluarga Besar",
+          price:650,
+          guests:10,
+          beds:"4 bilik tidur",
+          rooms:"Villa penuh",
+          image:"https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=900&q=65",
+          description:"Villa luas untuk keluarga besar dan kumpulan."
+        }
+      ];
+
+      const header = document.getElementById("header");
+      const menuButton = document.getElementById("menuButton");
+      const navLinks = document.getElementById("navLinks");
+      const unitGrid = document.getElementById("unitGrid");
+
+      const quickCheckIn = document.getElementById("quickCheckIn");
+      const quickCheckOut = document.getElementById("quickCheckOut");
+      const quickGuests = document.getElementById("quickGuests");
+      const quickButton = document.getElementById("quickButton");
+
+      const bookingForm = document.getElementById("bookingForm");
+      const nameInput = document.getElementById("name");
+      const phoneInput = document.getElementById("phone");
+      const checkIn = document.getElementById("checkIn");
+      const checkOut = document.getElementById("checkOut");
+      const unitSelect = document.getElementById("unitSelect");
+      const guestSelect = document.getElementById("guestSelect");
+      const notes = document.getElementById("notes");
+
+      const nightsText = document.getElementById("nights");
+      const priceText = document.getElementById("price");
+      const depositText = document.getElementById("deposit");
+      const totalText = document.getElementById("total");
+
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImage = document.getElementById("lightboxImage");
+      const lightboxClose = document.getElementById("lightboxClose");
+
+      function renderUnits() {
+        unitGrid.innerHTML = units.map((unit) => `
+          <article class="unit-card reveal show">
+            <div class="unit-image">
+              <img src="${unit.image}" alt="${unit.name}" loading="lazy" decoding="async">
+              <span class="unit-badge">${unit.badge}</span>
+            </div>
+
+            <div class="unit-body">
+              <div class="unit-top">
+                <div>
+                  <h3>${unit.name}</h3>
+                  <p>${unit.guests} tetamu maksimum</p>
+                </div>
+
+                <div class="unit-price">
+                  RM${unit.price}
+                  <small>/malam</small>
+                </div>
+              </div>
+
+              <p>${unit.description}</p>
+
+              <div class="unit-features">
+                <span>${unit.beds}</span>
+                <span>${unit.rooms}</span>
+                <span>Dapur</span>
+                <span>Parking</span>
+              </div>
+
+              <div class="unit-actions">
+                <button class="select-unit" type="button" data-unit="${unit.name}">Pilih Unit</button>
+                <button class="unit-view" type="button" data-unit="${unit.name}">＋</button>
+              </div>
+            </div>
+          </article>
+        `).join("");
+
+        unitGrid.querySelectorAll(".select-unit").forEach((button) => {
+          button.addEventListener("click", () => chooseUnit(button.dataset.unit));
+        });
+
+        unitGrid.querySelectorAll(".unit-view").forEach((button) => {
+          button.addEventListener("click", () => {
+            const unit = units.find((item) => item.name === button.dataset.unit);
+            if (unit) openLightbox(unit.image);
+          });
+        });
+      }
+
+      function populateUnits() {
+        unitSelect.innerHTML = units.map((unit) => `
+          <option value="${unit.name}" data-price="${unit.price}">
+            ${unit.name} — RM${unit.price}/malam
+          </option>
+        `).join("");
+      }
+
+      function chooseUnit(name) {
+        [...unitSelect.options].forEach((option) => {
+          option.selected = option.value === name;
+        });
+
+        calculate();
+        document.getElementById("tempahan").scrollIntoView({ behavior:"smooth" });
+      }
+
+      function getNights() {
+        if (!checkIn.value || !checkOut.value) return 0;
+
+        const start = new Date(checkIn.value + "T00:00:00");
+        const end = new Date(checkOut.value + "T00:00:00");
+
+        return Math.max(0, Math.ceil((end - start) / 86400000));
+      }
+
+      function calculate() {
+        const nights = getNights();
+        const selectedOption = unitSelect.options[unitSelect.selectedIndex];
+        const rate = Number(selectedOption?.dataset.price || 0);
+        const total = nights * rate;
+        const deposit = total * 0.5;
+
+        nightsText.textContent = nights + " malam";
+        priceText.textContent = "RM" + total.toLocaleString("en-MY");
+        depositText.textContent = "RM" + deposit.toLocaleString("en-MY");
+        totalText.textContent = "RM" + total.toLocaleString("en-MY");
+
+        return { nights, rate, total, deposit };
+      }
+
+      function setDates() {
+        const today = new Date().toISOString().split("T")[0];
+        [quickCheckIn,quickCheckOut,checkIn,checkOut].forEach((input) => input.min = today);
+      }
+
+      function openLightbox(image) {
+        lightboxImage.src = image;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden","false");
+        document.body.classList.add("modal-open");
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove("open");
+        lightbox.setAttribute("aria-hidden","true");
+        document.body.classList.remove("modal-open");
+      }
+
+      quickButton.addEventListener("click", () => {
+        if (!quickCheckIn.value || !quickCheckOut.value) {
+          alert("Sila pilih tarikh check-in dan check-out.");
+          return;
+        }
+
+        checkIn.value = quickCheckIn.value;
+        checkOut.value = quickCheckOut.value;
+        guestSelect.value = quickGuests.value;
+
+        calculate();
+        document.getElementById("tempahan").scrollIntoView({ behavior:"smooth" });
+      });
+
+      [checkIn,checkOut,unitSelect].forEach((element) => {
+        element.addEventListener("change", () => {
+          if (checkIn.value) checkOut.min = checkIn.value;
+          calculate();
+        });
+      });
+
+      bookingForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+
+        if (!bookingForm.reportValidity()) return;
+
+        const data = calculate();
+
+        if (data.nights <= 0) {
+          alert("Sila pastikan check-out selepas check-in.");
+          return;
+        }
+
+        const message =
+`Hai Kinabalu Highland Haven, saya ingin membuat permintaan booking.
+
+Nama: ${nameInput.value}
+WhatsApp: ${phoneInput.value}
+Check-in: ${checkIn.value}
+Check-out: ${checkOut.value}
+Jumlah Malam: ${data.nights}
+Penginapan: ${unitSelect.value}
+Jumlah Tetamu: ${guestSelect.value}
+Harga Semalam: RM${data.rate}
+Jumlah Anggaran: RM${data.total}
+Deposit 50%: RM${data.deposit}
+Catatan: ${notes.value || "-"}
+
+Mohon semak kekosongan dan sahkan harga akhir.`;
+
+        window.open(
+          "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message),
+          "_blank",
+          "noopener,noreferrer"
+        );
+      });
+
+      document.querySelectorAll(".gallery button").forEach((button) => {
+        button.addEventListener("click", () => openLightbox(button.dataset.image));
+      });
+
+      lightboxClose.addEventListener("click", closeLightbox);
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) closeLightbox();
+      });
+
+      menuButton.addEventListener("click", () => {
+        navLinks.classList.toggle("open");
+        document.body.classList.toggle("menu-open");
+      });
+
+      navLinks.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          document.body.classList.remove("menu-open");
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        header.classList.toggle("scrolled", window.scrollY > 30);
+      }, { passive:true });
+
+      const reveals = document.querySelectorAll(".reveal");
+
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold:.1 });
+
+        reveals.forEach((element) => observer.observe(element));
+
+        const counterObserver = new IntersectionObserver((entries) => {
+          if (!entries[0].isIntersecting) return;
+
+          document.querySelectorAll(".counter").forEach((counter) => {
+            const target = Number(counter.dataset.target);
+            const start = performance.now();
+
+            function animate(now) {
+              const progress = Math.min((now - start) / 900, 1);
+              counter.textContent = Math.floor(progress * target);
+              if (progress < 1) requestAnimationFrame(animate);
+            }
+
+            requestAnimationFrame(animate);
+          });
+
+          counterObserver.disconnect();
+        }, { threshold:.35 });
+
+        counterObserver.observe(document.querySelector(".trust"));
+      } else {
+        reveals.forEach((element) => element.classList.add("show"));
+      }
+setDates();
+      populateUnits();
+      renderUnits();
+      calculate();
+    })();
+  </script>
+</body>
+</html>
